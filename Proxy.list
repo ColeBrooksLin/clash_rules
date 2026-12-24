@@ -3,9 +3,6 @@
 # 机场域名
 DOMAIN-SUFFIX,llgjc.org
 
-# 优化网络工具需要代理的地址
-DOMAIN-SUFFIX,doh.pubdefault
-
 # 证书申请
 DOMAIN-SUFFIX,letsencrypt.org
 

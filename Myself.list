@@ -3,20 +3,12 @@
 
 # 自有域名
 DOMAIN-SUFFIX,1852043.xyz
-DOMAIN-SUFFIX,ilgq.dpdns.org
-DOMAIN-SUFFIX,ilgq.qzz.io
-DOMAIN-SUFFIX,ilgq.ccwu.cc
-DOMAIN-SUFFIX,ileo.ccwu.cc
-DOMAIN-SUFFIX,cnbox.ccwu.cc
-DOMAIN-SUFFIX,cbyz.ccwu.cc
-DOMAIN-SUFFIX,coes.ccwu.cc
-DOMAIN-SUFFIX,ilgq.cc.cd
-DOMAIN-SUFFIX,ileo.cc.cd
-DOMAIN-SUFFIX,ilgq.l.cd
-DOMAIN-SUFFIX,ileo.l.cd
-DOMAIN-SUFFIX,nbox.l.cd
-DOMAIN-SUFFIX,byz.l.cd
-DOMAIN-SUFFIX,oes.l.cd
+DOMAIN-SUFFIX,dpdns.org
+DOMAIN-SUFFIX,qzz.io
+DOMAIN-SUFFIX,ccwu.cc
+DOMAIN-SUFFIX,cc.cd
+DOMAIN-SUFFIX,l.cd
+
 
 # 机场节点域名
 DOMAIN-KEYWORD,yfjcs
@@ -30,4 +22,3 @@ IP-CIDR,3.105.246.213/32,no-resolve
 IP-CIDR,3.139.26.141/32,no-resolve
 IP-CIDR,18.225.104.71/32,no-resolve
 IP-CIDR,13.61.102.86/32,no-resolve
-
